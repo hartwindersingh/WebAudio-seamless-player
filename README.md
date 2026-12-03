@@ -1,6 +1,6 @@
-# jAudio Pro Studio
+# WebAudio Seamless Player
 
-A browser-based audio player and listening workspace built as a single-page HTML application. **jAudio Pro Studio v6** combines playlist controls, looping and playback tools, audio processing, and selectable listening profiles in a responsive interface.
+A browser-based audio player and listening workspace built as a single-page HTML application. **WebAudio Seamless Player v6** combines playlist controls, looping and playback tools, audio processing, and selectable listening profiles in a responsive interface.
 
 The project is designed to run locally in a modern desktop browser without a build step or installation.
 
@@ -48,8 +48,8 @@ No Node.js, package manager, compilation, or build command is required.
 ### Clone with Git
 
 ```bash
-git clone https://github.com/hartwindersingh/jAudio-seamless-player.git
-cd jAudio-seamless-player
+git clone https://github.com/hartwindersingh/WebAudio-seamless-player.git
+cd WebAudio-seamless-player
 ```
 
 Then open `index.html` in your browser.
@@ -75,7 +75,7 @@ An internet connection is required for the CDN-hosted libraries unless you adapt
 ## Project structure
 
 ```text
-jAudio-seamless-player/
+WebAudio-seamless-player/
 ├── index.html    # Complete single-page application
 ├── README.md     # Project overview and usage instructions
 └── LICENSE       # Proprietary, all-rights-reserved terms
@@ -91,7 +91,7 @@ When contributing, please keep the application usable as a standalone page and t
 
 **Hartwinder Singh**
 
-Project: [jAudio Seamless Player](https://github.com/hartwindersingh/jAudio-seamless-player)
+Project: [WebAudio Seamless Player](https://github.com/hartwindersingh/WebAudio-seamless-player)
 
 ## License and permissions
 

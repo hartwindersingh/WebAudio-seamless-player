@@ -76,12 +76,14 @@ An internet connection is required for the CDN-hosted libraries unless you adapt
 
 ```text
 jAudio-seamless-player/
-└── index.html    # Complete single-page application
+├── index.html    # Complete single-page application
+├── README.md     # Project overview and usage instructions
+└── LICENSE       # Proprietary, all-rights-reserved terms
 ```
 
 ## Development
 
-The current release is intentionally kept as a single HTML file containing the interface, styling, and application logic. You can edit `index.html) directly and refresh the browser to test changes.
+The current release is intentionally kept as a single HTML file containing the interface, styling, and application logic. You can edit `index.html` directly and refresh the browser to test changes.
 
 When contributing, please keep the application usable as a standalone page and test playback, queue handling, looping, bookmarks, and audio effects after making changes.
 
@@ -91,6 +93,12 @@ When contributing, please keep the application usable as a standalone page and t
 
 Project: [jAudio Seamless Player](https://github.com/hartwindersingh/jAudio-seamless-player)
 
-## License
+## License and permissions
 
-No open-source license has been specified yet. Unless a license is added to this repository, the source remains subject to the default copyright rules; reuse, redistribution, and modification are not automatically granted.
+**Proprietary – All Rights Reserved.**
+
+This project is not open source. No permission or licence is granted to use, copy, reproduce, modify, adapt, distribute, publish, sublicense, or commercially exploit any part of this repository without obtaining **prior written permission** from the copyright holder, Hartwinder Singh.
+
+Viewing or downloading the source does not grant permission to reuse it. To request permission, contact the copyright holder through [GitHub](https://github.com/hartwindersingh).
+
+See the [LICENSE](LICENSE) file for the complete terms. Any rights or exceptions that cannot legally be restricted remain unaffected.
